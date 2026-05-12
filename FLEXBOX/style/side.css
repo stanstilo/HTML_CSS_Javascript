@@ -1,0 +1,143 @@
+.grid{
+    display: flex;
+    border:1px solid #000;
+
+}
+.gutters{
+    margin:-10px 0 10 -10px;
+    border:1px solid #000;
+}
+.gutters > .cell{
+  padding:10px 0 0 10px;
+}
+.cell{
+    flex:1; 
+    color:#fff;
+    border:1px solid #000;
+    
+
+}
+.cell >div{
+    background-color: rgba(0, 0, 0, .6);
+   padding:10px;
+   height:100%;
+   border:1px solid #000;
+}
+.large{
+    flex-grow: 3;
+}
+*{
+    margin: 0px;
+}
+.drig{
+    display:flex;
+}
+.drig div div{
+    background-color: rgba(125, 125, 125, .6);
+    padding:10px;
+    height:100%;
+}
+.gut{
+    margin:-10px 0 10px -10px;
+}
+.half{
+  flex-basis: 50%;
+
+}
+.third{
+flex-basis: 33.3%
+}
+.fourth{
+ flex-basis: 25%;
+}
+.fifth{
+    flex-basis: 20%;
+}
+.sixth{
+    flex-basis: 16.6%;
+}
+.vcenter{
+    display:flex;
+    height:100px;
+    border:1px solid #000;
+    align-items: center;
+    justify-content: center;
+}
+nav{
+   
+    justify-content: flex-end;
+    border:1px solid #000;
+    display: flex;
+}
+.alt-cent{
+    display:flex;
+    height:100px;
+  flex-basis: 25%;  
+}
+li{
+    list-style-type: none;
+    flex-basis: 25%;
+    border:1px solid #000;
+}
+
+p{
+    margin:0;
+}
+.media{
+    display: flex;
+    flex-flow: row wrap;
+
+}
+.figure{
+    flex:1 1 5%;
+    align-self: flex-start;
+    order:;
+    margin-left: 15px;
+}
+
+.media-body{
+    flex:1 1 60%;
+}
+p{
+    margin:0 10px 20px 30px;
+}
+#bobo{
+    display:flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin:0;
+   
+    
+}
+#main{
+    display:flex;  
+    flex-wrap: wrap;
+
+}
+#content{
+  flex:4 1 0%;
+ 
+}
+
+#secondary{
+    /*flex-basis: 200px;*/
+    order:-1;
+    flex:1;
+}
+
+#tertiary{
+    /*flex-basis: 150px;*/
+    flex:1;
+}
+#header, #footer{
+    text-align: center;
+    padding:20px;
+}
+#main *{
+    padding: 20px;
+}
+@media screen and (max-width: 477px){
+    #main{
+    display: block;
+    }
+}
